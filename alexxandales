@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aizie Andales Lavado - Virtual Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background: #4a6fa5;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 { margin: 0; font-size: 40px; }
+        header h2 { margin-top: 10px; font-size: 22px; font-weight: 300; }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h3 {
+            font-size: 26px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        p, li { font-size: 18px; line-height: 1.6; }
+
+        .bio-list li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            background: #e3e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aizie Andales Lavado</h1>
+        <h2>Virtual Assistant | Freelance Administrative Support</h2>
+    </header>
+
+    <section>
+        <h3>About Me</h3>
+        <ul class="bio-list">
+            <li>Helping businesses stay organized and productive</li>
+            <li>Expert in email management, scheduling & client support</li>
+            <li>Reliable, detail-oriented, and always on time</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Services</h3>
+        <ul>
+            <li>Email & Calendar Management</li>
+            <li>Client Communication & Support</li>
+            <li>Data Entry & Document Organization</li>
+            <li>Administrative Assistance</li>
+            <li>Task Coordination & Scheduling</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Contact</h3>
+        <p>Email: <strong>your-email@example.com</strong></p>
+        <p>LinkedIn: <strong>your-link-here</strong></p>
+    </section>
+
+    <footer>
+        © 2025 Aizie Andales Lavado — Virtual Assistant
+    </footer>
+
+</body>
+</html>
